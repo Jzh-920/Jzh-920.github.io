@@ -2,7 +2,7 @@
 window.SITE = {
   profile: {
     name: 'Jiaozh',
-    githubUsername: 'Jiaozh', // 部署前改成你的 GitHub 用户名
+    githubUsername: 'Jzh-920', // 部署前改成你的 GitHub 用户名
     tagline: '前端出身，正在长成一个能扛住后端的 Agent 工程师',
     intro:
       '27 届在校生，求职方向是 LLM Agent / AI 应用工程。我从 Vue 前端起步，现在把两个真实的 Agent 工程项目当作后端教材：一边写代码，一边把踩过的坑写成可追溯的学习记录。相信「效果声明必须有证据」，也相信好的交互能让复杂系统变得可读。',
