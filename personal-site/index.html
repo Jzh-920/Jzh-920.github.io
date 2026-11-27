@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jiaozh · Agent 工程师成长记录</title>
+  <meta name="description" content="27 届 Agent 方向求职者的个人介绍、学习记录与项目展示。" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='7' fill='%2322d3ee'/%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%23a3e635' stroke-width='2' stroke-dasharray='6 8'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <div class="bg-stage" aria-hidden="true">
+    <div class="bg-aurora"></div>
+    <div class="bg-beam bg-beam--1"></div>
+    <div class="bg-beam bg-beam--2"></div>
+    <div class="bg-grid"></div>
+    <div class="bg-grain"></div>
+  </div>
+
+  <div class="scroll-progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <header class="nav" id="nav">
+    <a class="nav__brand" href="#top">
+      <span class="nav__lens" aria-hidden="true"></span>
+      <span class="nav__name">Jiaozh<span class="nav__dot">.dev</span></span>
+    </a>
+    <nav class="nav__links" id="navLinks" aria-label="主导航">
+      <a href="#about" data-spy="about">关于我</a>
+      <a href="#log" data-spy="log">学习记录</a>
+      <a href="#projects" data-spy="projects">项目展示</a>
+      <a href="#contact" data-spy="contact">联系</a>
+    </nav>
+    <div class="nav__actions">
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="切换深浅主题" title="切换深浅主题">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+      </button>
+      <a class="btn btn--primary nav__cta" href="#projects">看项目</a>
+      <button class="nav__burger" id="burger" type="button" aria-label="打开菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__inner">
+        <p class="hero__eyebrow reveal">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          27 届 · Agent / AI 应用方向 · 求职中
+        </p>
+        <h1 class="hero__title reveal">
+          把每次踩坑，<br />都变成<em class="hero__em">可追溯的证据</em>。
+        </h1>
+        <p class="hero__sub reveal" id="heroSub"></p>
+        <div class="hero__terminal reveal" aria-label="终端风格的自我介绍">
+          <div class="terminal__bar">
+            <span class="terminal__dot" style="--c:var(--danger)"></span>
+            <span class="terminal__dot" style="--c:var(--warning)"></span>
+            <span class="terminal__dot" style="--c:var(--success)"></span>
+            <span class="terminal__title">jiaozh@lab:~</span>
+          </div>
+          <pre class="terminal__body"><code id="terminalCode"></code><span class="terminal__cursor" aria-hidden="true"></span></pre>
+        </div>
+        <div class="hero__actions reveal">
+          <a class="btn btn--primary" href="#projects">项目展示</a>
+          <a class="btn btn--ghost" href="#log">学习记录</a>
+        </div>
+        <dl class="hero__stats reveal" id="heroStats"></dl>
+      </div>
+      <div class="hero__orbit" aria-hidden="true">
+        <div class="orbit orbit--1"><i class="orbit__particle"></i></div>
+        <div class="orbit orbit--2"><i class="orbit__particle orbit__particle--green"></i></div>
+        <div class="orbit orbit--3"><i class="orbit__particle orbit__particle--amber"></i></div>
+        <div class="orbit__core"></div>
+      </div>
+      <a class="hero__scrollhint" href="#about" aria-label="向下滚动">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="section__head reveal">
+        <span class="section__index">01</span>
+        <h2 class="section__title">关于我</h2>
+        <p class="section__desc">前端出身，正在用两个真实工程项目补齐后端与 Agent 工程能力。</p>
+      </div>
+      <div class="about">
+        <div class="about__intro card reveal">
+          <p id="aboutIntro"></p>
+          <dl class="about__facts" id="aboutFacts"></dl>
+        </div>
+        <div class="about__skills" id="skillGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============ LOG ============ -->
+    <section class="section section--alt" id="log">
+      <div class="section__head reveal">
+        <span class="section__index">02</span>
+        <h2 class="section__title">学习记录</h2>
+        <p class="section__desc">每条记录都来自真实工程问题：现象 → 方案对比 → 收获。点击展开细节。</p>
+      </div>
+      <div class="log-toolbar reveal">
+        <div class="log-filter" id="logFilter" role="tablist" aria-label="按分类筛选"></div>
+        <label class="log-search">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input type="search" id="logSearch" placeholder="搜索标题、标签或内容…" aria-label="搜索学习记录" />
+        </label>
+      </div>
+      <p class="log-count" id="logCount" aria-live="polite"></p>
+      <ol class="timeline" id="timeline"></ol>
+      <div class="log-empty" id="logEmpty" hidden>
+        <p>没有匹配的记录。换个关键词，或清除筛选。</p>
+        <button class="btn btn--ghost" id="logReset" type="button">清除筛选</button>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="section__head reveal">
+        <span class="section__index">03</span>
+        <h2 class="section__title">项目展示</h2>
+        <p class="section__desc">不是 Demo 堆砌：每个项目都有真实要解决的问题和可验证的行为。点开看架构取舍。</p>
+      </div>
+      <div class="projects" id="projectGrid"></div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section--alt" id="contact">
+      <div class="contact card reveal">
+        <div class="contact__text">
+          <span class="section__index">04</span>
+          <h2 class="section__title">一起聊聊 Agent 工程</h2>
+          <p>如果你在招 27 届的 Agent / AI 应用方向实习生或校招，或者想交流 RAG、MCP、Agent 评测的实践，欢迎来 GitHub 找我。</p>
+        </div>
+        <div class="contact__actions">
+          <a class="btn btn--primary btn--lg" id="githubLink" href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.75 2.69 1.25 3.34.95.1-.74.4-1.25.72-1.53-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.77 1.05.77 2.12v3.14c0 .3.21.66.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+            GitHub 主页
+          </a>
+          <button class="btn btn--ghost btn--lg" id="copyLink" type="button">复制本站链接</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Jiaozh · 原生 HTML / CSS / JS 构建 · 托管于 GitHub Pages</p>
+    <button class="footer__top" id="backTop" type="button">回到顶部 ↑</button>
+  </footer>
+
+  <!-- ============ PROJECT DRAWER ============ -->
+  <div class="drawer-scrim" id="drawerScrim" hidden></div>
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" hidden>
+    <div class="drawer__head">
+      <div>
+        <p class="drawer__kicker" id="drawerKicker"></p>
+        <h3 class="drawer__title" id="drawerTitle"></h3>
+      </div>
+      <button class="drawer__close" id="drawerClose" type="button" aria-label="关闭详情">✕</button>
+    </div>
+    <div class="drawer__body" id="drawerBody"></div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/main.js"></script>
+</body>
+</html>
